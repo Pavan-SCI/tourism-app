@@ -4,7 +4,7 @@ import { Compass, ChevronLeft, ChevronRight, Calendar } from 'lucide-react';
 const HERO_SLIDES = [
   {
     image: 'https://images.unsplash.com/photo-1543872084-c7bd3822856f?q=80&w=1920',
-    title: 'Blue Lanka Tours',
+    title: 'Reisenova Travels & Tours',
     subtitle: 'Hallmark of Sri Lankan Travel',
     description: 'Immerse yourself in bespoke journeys designed around breathtaking wildlife, ancient heritage, and serene landscapes.'
   },
